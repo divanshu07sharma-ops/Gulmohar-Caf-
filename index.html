@@ -1,0 +1,476 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1e2b21">
+  <meta name="description" content="Gulmohar Café — speciality coffee, comforting food and warm neighbourhood gatherings.">
+  <title>Gulmohar Café — Coffee, Comfort & Community</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="notice" role="note">
+    <p>Free parking this week</p>
+    <a href="#visit">Find Gulmohar</a>
+  </div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="Gulmohar Café home">
+        <span class="brand-seal" aria-hidden="true">G</span>
+        <span>Gulmohar <b>Café</b></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#story">Our story</a>
+        <a href="#menu">Menu</a>
+        <a href="#shop">Shop coffee</a>
+        <a href="#delivery">Order at home</a>
+        <a href="#visit">Cafés</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-button" id="themeToggle" type="button" aria-label="Switch to dark theme">
+          <span class="theme-icon" aria-hidden="true"></span>
+        </button>
+        <button class="bag-button" id="bagButton" type="button" aria-label="Open shopping bag">
+          Bag <span id="bagCount">0</span>
+        </button>
+        <a class="header-order" href="#booking">Book a table</a>
+        <button class="menu-button" id="menuButton" type="button" aria-label="Open menu" aria-controls="mobileMenu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation" aria-hidden="true">
+      <a href="#story">Our story</a>
+      <a href="#menu">Menu</a>
+      <a href="#shop">Shop coffee</a>
+      <a href="#delivery">Order at home</a>
+      <a href="#visit">Cafés</a>
+      <a class="mobile-book" href="#booking">Book a table</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-slide is-active" data-slide="0">
+        <img src="cafe-interior.jpg" alt="A bright Gulmohar-style café interior">
+        <div class="hero-shade"></div>
+      </div>
+      <div class="hero-slide" data-slide="1">
+        <img src="coffee-pour.jpg" alt="Fresh coffee being prepared by hand">
+        <div class="hero-shade"></div>
+      </div>
+      <div class="hero-slide" data-slide="2">
+        <img src="latte.jpg" alt="Fresh coffee in a ceramic cup">
+        <div class="hero-shade"></div>
+      </div>
+
+      <div class="hero-content">
+        <p class="eyebrow">Modern Indian coffee house</p>
+        <h1 id="hero-title">Coffee has a<br><em>place here.</em></h1>
+        <p class="hero-copy">Thoughtfully sourced. Roasted fresh. Served with a table, a window and nowhere else to be.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#menu">Explore menu <span>↗</span></a>
+          <a class="text-link" href="#visit">Visit the café <span>→</span></a>
+        </div>
+      </div>
+
+      <div class="hero-status">
+        <span class="status-dot"></span>
+        <span id="openStatus">Open today</span>
+      </div>
+
+      <div class="hero-controls" aria-label="Hero slides">
+        <button type="button" class="hero-arrow" id="previousSlide" aria-label="Previous slide">←</button>
+        <span><b id="slideNumber">01</b> / 03</span>
+        <button type="button" class="hero-arrow" id="nextSlide" aria-label="Next slide">→</button>
+      </div>
+    </section>
+
+    <div class="ticker" aria-label="Gulmohar highlights">
+      <div class="ticker-track">
+        <span>Speciality coffee</span><i>✦</i>
+        <span>Fresh from the kitchen</span><i>✦</i>
+        <span>Roasted in small batches</span><i>✦</i>
+        <span>Made for conversation</span><i>✦</i>
+        <span>Speciality coffee</span><i>✦</i>
+        <span>Fresh from the kitchen</span><i>✦</i>
+        <span>Roasted in small batches</span><i>✦</i>
+        <span>Made for conversation</span><i>✦</i>
+      </div>
+    </div>
+
+    <section class="story-section section-shell" id="story">
+      <div class="section-heading">
+        <p class="kicker">Why Gulmohar</p>
+        <h2>Good coffee feels<br>like coming home.</h2>
+      </div>
+
+      <div class="reason-grid">
+        <article class="reason-card reason-card-image">
+          <img src="cafe-table.jpg" alt="A welcoming café table">
+          <div class="reason-number">01</div>
+          <h3>It began with a table</h3>
+          <p>One shaded table, a kettle of chai and a neighbourhood made the first Gulmohar café.</p>
+        </article>
+        <article class="reason-card">
+          <div class="reason-number">02</div>
+          <div class="round-mark" aria-hidden="true">G</div>
+          <h3>We roast with purpose</h3>
+          <p>Balanced, expressive beans from India and beyond—roasted in small batches for everyday cups.</p>
+        </article>
+        <article class="reason-card reason-card-image">
+          <img src="coffee-beans.jpg" alt="Fresh roasted coffee beans">
+          <div class="reason-number">03</div>
+          <h3>Your everyday ritual</h3>
+          <p>For quick mornings, slow afternoons and all the conversations that happen between.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="shop-section" id="shop">
+      <div class="section-shell">
+        <div class="shop-heading">
+          <div>
+            <p class="kicker">Take Gulmohar home</p>
+            <h2>Freshly roasted.<br>Ready for your ritual.</h2>
+          </div>
+          <a class="text-link dark-link" href="#menu">Browse the café menu <span>→</span></a>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card">
+            <div class="product-image latte-tone">
+              <span class="product-tag">Bestseller</span>
+              <img src="latte.jpg" alt="Gulmohar house blend coffee">
+              <button class="quick-add" type="button" data-product="House Blend" data-price="499" aria-label="Add House Blend to bag">+</button>
+            </div>
+            <div class="product-info">
+              <p>Medium roast · 250 g</p>
+              <h3>House Blend</h3>
+              <span>₹499</span>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-image bean-tone">
+              <span class="product-tag">South India</span>
+              <img src="coffee-beans.jpg" alt="Gulmohar monsoon coffee beans">
+              <button class="quick-add" type="button" data-product="Monsoon Malabar" data-price="649" aria-label="Add Monsoon Malabar to bag">+</button>
+            </div>
+            <div class="product-info">
+              <p>Dark roast · 250 g</p>
+              <h3>Monsoon Malabar</h3>
+              <span>₹649</span>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-image pour-tone">
+              <span class="product-tag">For brewing</span>
+              <img src="coffee-pour.jpg" alt="Gulmohar pour over coffee">
+              <button class="quick-add" type="button" data-product="Hill Country" data-price="575" aria-label="Add Hill Country to bag">+</button>
+            </div>
+            <div class="product-info">
+              <p>Light roast · 250 g</p>
+              <h3>Hill Country</h3>
+              <span>₹575</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="delivery-section" id="delivery">
+      <div class="delivery-copy">
+        <p class="kicker">Gulmohar at home</p>
+        <h2>Good coffee.<br>Delivered.</h2>
+        <p>Fresh coffee, café favourites and roasted beans brought to your door within our delivery area.</p>
+        <ul>
+          <li><strong>30–45 min</strong><span>Estimated delivery</span></li>
+          <li><strong>₹299</strong><span>Minimum order</span></li>
+          <li><strong>Free</strong><span>Delivery over ₹799</span></li>
+        </ul>
+      </div>
+      <form class="delivery-form" id="deliveryForm">
+        <p class="delivery-step">Check delivery in your area</p>
+        <label>
+          <span>Delivery postcode or area</span>
+          <input name="area" type="text" placeholder="Enter postcode or neighbourhood" autocomplete="postal-code" required>
+        </label>
+        <label>
+          <span>What would you like?</span>
+          <select name="orderType">
+            <option>Fresh coffee beans</option>
+            <option>Café food</option>
+            <option>Drinks & desserts</option>
+            <option>Mixed order</option>
+          </select>
+        </label>
+        <button class="button button-primary" type="submit">Check & order <span>↗</span></button>
+        <small>We confirm availability and delivery time on WhatsApp.</small>
+      </form>
+    </section>
+
+    <section class="menu-section section-shell" id="menu">
+      <div class="menu-intro">
+        <p class="kicker">Café menu</p>
+        <h2>Come hungry.<br>Stay awhile.</h2>
+        <p>From slow-morning comfort food to fresh brews and little sweet endings.</p>
+        <div class="menu-tabs" role="tablist" aria-label="Filter menu">
+          <button type="button" class="is-selected" data-category="all" role="tab" aria-selected="true">All</button>
+          <button type="button" data-category="coffee" role="tab" aria-selected="false">Coffee</button>
+          <button type="button" data-category="food" role="tab" aria-selected="false">Food</button>
+          <button type="button" data-category="dessert" role="tab" aria-selected="false">Desserts</button>
+        </div>
+      </div>
+
+      <div class="menu-list">
+        <article class="menu-item" data-category="coffee">
+          <span class="item-index">01</span>
+          <div><h3>Masala chai</h3><p>Fresh ginger, cardamom, Assam tea</p></div>
+          <strong>₹60</strong>
+        </article>
+        <article class="menu-item" data-category="coffee">
+          <span class="item-index">02</span>
+          <div><h3>Cappuccino</h3><p>Double shot, textured milk</p></div>
+          <strong>₹140</strong>
+        </article>
+        <article class="menu-item" data-category="coffee">
+          <span class="item-index">03</span>
+          <div><h3>Cold coffee</h3><p>House blend, ice, café classic</p></div>
+          <strong>₹160</strong>
+        </article>
+        <article class="menu-item" data-category="food">
+          <span class="item-index">04</span>
+          <div><h3>Paneer tikka sandwich</h3><p>Mint chutney, grilled sourdough</p></div>
+          <strong>₹180</strong>
+        </article>
+        <article class="menu-item" data-category="food">
+          <span class="item-index">05</span>
+          <div><h3>White sauce pasta</h3><p>Garlic bread, herbs, parmesan</p></div>
+          <strong>₹220</strong>
+        </article>
+        <article class="menu-item" data-category="food">
+          <span class="item-index">06</span>
+          <div><h3>Aloo paratha</h3><p>Curd, pickle, spiced potato</p></div>
+          <strong>₹130</strong>
+        </article>
+        <article class="menu-item" data-category="dessert">
+          <span class="item-index">07</span>
+          <div><h3>Gulab jamun cheesecake</h3><p>Pistachio, rose, house special</p></div>
+          <strong>₹190</strong>
+        </article>
+        <article class="menu-item" data-category="dessert">
+          <span class="item-index">08</span>
+          <div><h3>Chocolate brownie</h3><p>Warm, dark chocolate sauce</p></div>
+          <strong>₹150</strong>
+        </article>
+        <article class="menu-item" data-category="coffee">
+          <span class="item-index">09</span>
+          <div><h3>Classic Americano</h3><p>Double espresso, hot water</p></div>
+          <strong>₹120</strong>
+        </article>
+        <article class="menu-item" data-category="coffee">
+          <span class="item-index">10</span>
+          <div><h3>Hazelnut latte</h3><p>Espresso, milk, roasted hazelnut</p></div>
+          <strong>₹190</strong>
+        </article>
+        <article class="menu-item" data-category="coffee">
+          <span class="item-index">11</span>
+          <div><h3>Caramel frappe</h3><p>Blended coffee, caramel, cream</p></div>
+          <strong>₹210</strong>
+        </article>
+        <article class="menu-item" data-category="coffee">
+          <span class="item-index">12</span>
+          <div><h3>Filter coffee</h3><p>South Indian style, hot milk</p></div>
+          <strong>₹90</strong>
+        </article>
+        <article class="menu-item" data-category="coffee">
+          <span class="item-index">13</span>
+          <div><h3>Belgian hot chocolate</h3><p>Dark cocoa, warm milk, cream</p></div>
+          <strong>₹180</strong>
+        </article>
+        <article class="menu-item" data-category="food">
+          <span class="item-index">14</span>
+          <div><h3>Peri-peri fries</h3><p>Crispy fries, house spice, dip</p></div>
+          <strong>₹130</strong>
+        </article>
+        <article class="menu-item" data-category="food">
+          <span class="item-index">15</span>
+          <div><h3>Classic veg burger</h3><p>Grilled patty, cheese, fries</p></div>
+          <strong>₹170</strong>
+        </article>
+        <article class="menu-item" data-category="food">
+          <span class="item-index">16</span>
+          <div><h3>Margherita pizza</h3><p>Tomato, mozzarella, basil</p></div>
+          <strong>₹240</strong>
+        </article>
+        <article class="menu-item" data-category="food">
+          <span class="item-index">17</span>
+          <div><h3>Vegetable momos</h3><p>Steamed or fried, spicy chutney</p></div>
+          <strong>₹120</strong>
+        </article>
+        <article class="menu-item" data-category="food">
+          <span class="item-index">18</span>
+          <div><h3>Hakka noodles</h3><p>Wok-tossed vegetables, chilli oil</p></div>
+          <strong>₹180</strong>
+        </article>
+        <article class="menu-item" data-category="food">
+          <span class="item-index">19</span>
+          <div><h3>Corn & cheese quesadilla</h3><p>Roasted corn, cheese, salsa</p></div>
+          <strong>₹210</strong>
+        </article>
+        <article class="menu-item" data-category="dessert">
+          <span class="item-index">20</span>
+          <div><h3>Belgian chocolate waffle</h3><p>Chocolate sauce, vanilla ice cream</p></div>
+          <strong>₹210</strong>
+        </article>
+        <article class="menu-item" data-category="dessert">
+          <span class="item-index">21</span>
+          <div><h3>Tiramisu jar</h3><p>Espresso sponge, mascarpone cream</p></div>
+          <strong>₹200</strong>
+        </article>
+        <article class="menu-item" data-category="dessert">
+          <span class="item-index">22</span>
+          <div><h3>Lotus biscoff sundae</h3><p>Cookie crumble, caramel, ice cream</p></div>
+          <strong>₹220</strong>
+        </article>
+        <article class="menu-item" data-category="dessert">
+          <span class="item-index">23</span>
+          <div><h3>Warm carrot halwa</h3><p>Cashew, cardamom, vanilla scoop</p></div>
+          <strong>₹140</strong>
+        </article>
+      </div>
+    </section>
+
+    <section class="visit-section" id="visit">
+      <div class="visit-photo">
+        <img src="cafe-table.jpg" alt="Gulmohar café seating area">
+      </div>
+      <div class="visit-details">
+        <p class="kicker">Come by today</p>
+        <h2>A good place<br>to be.</h2>
+        <div class="visit-row">
+          <div>
+            <span>Garden Road</span>
+            <p>12, Garden Road<br>Near Central Park<br>Your City 000000</p>
+          </div>
+          <div>
+            <span>Opening hours</span>
+            <p>Mon–Fri&nbsp; 9 am–10 pm<br>Sat–Sun&nbsp; 8 am–11 pm</p>
+          </div>
+        </div>
+        <div class="visit-actions">
+          <a class="button button-light" href="https://www.google.com/maps/search/?api=1&query=Central+Park" target="_blank" rel="noopener">Get directions <span>↗</span></a>
+          <a class="text-link light-link" href="tel:+919928269276">Call café <span>→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="booking-section section-shell" id="booking">
+      <div class="booking-copy">
+        <p class="kicker">Reservations</p>
+        <h2>Save a seat.</h2>
+        <p>Tell us when you’re arriving. We’ll open WhatsApp with your request ready.</p>
+        <div class="booking-note">
+          <span id="openStatusSide">Open today</span>
+          <small>Average reply time: 15 minutes</small>
+        </div>
+      </div>
+      <form class="booking-form" id="bookingForm">
+        <label>
+          <span>Your name</span>
+          <input name="name" type="text" autocomplete="name" placeholder="Enter your name" required>
+        </label>
+        <div class="form-row">
+          <label>
+            <span>Date</span>
+            <input name="date" type="date" required>
+          </label>
+          <label>
+            <span>Time</span>
+            <input name="time" type="time" min="09:00" max="22:00" required>
+          </label>
+        </div>
+        <label>
+          <span>Guests</span>
+          <select name="guests">
+            <option>1 guest</option>
+            <option selected>2 guests</option>
+            <option>3 guests</option>
+            <option>4 guests</option>
+            <option>5 guests</option>
+            <option>6 or more</option>
+          </select>
+        </label>
+        <button class="button button-primary form-submit" type="submit">Request a table <span>↗</span></button>
+      </form>
+    </section>
+
+    <section class="faq-section section-shell">
+      <div>
+        <p class="kicker">Good to know</p>
+        <h2>Questions,<br>answered.</h2>
+      </div>
+      <div class="faq-list">
+        <details><summary>Do you have parking?</summary><p>Yes, free parking is available for two-wheelers and a few cars.</p></details>
+        <details><summary>Is everything vegetarian?</summary><p>Yes. Gulmohar’s complete kitchen is vegetarian.</p></details>
+        <details><summary>Can I work from the café?</summary><p>Free Wi-Fi and charging points are available throughout the day.</p></details>
+        <details><summary>Can I host a birthday?</summary><p>Yes, for groups of up to 25 people. Message us three days ahead.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-main section-shell">
+      <div class="footer-brand">
+        <a class="brand footer-logo" href="#top"><span class="brand-seal">G</span><span>Gulmohar <b>Café</b></span></a>
+        <p>Slow mornings. Strong coffee.<br>Good neighbourhood company.</p>
+      </div>
+      <div class="footer-links">
+        <div><span>Explore</span><a href="#story">Our story</a><a href="#menu">Menu</a><a href="#shop">Shop coffee</a></div>
+        <div><span>Visit</span><a href="#visit">Café & hours</a><a href="#booking">Reservations</a><a href="tel:+919928269276">Call us</a></div>
+        <div><span>Connect</span><a href="https://wa.me/919928269276" target="_blank" rel="noopener">WhatsApp</a><a href="#booking">Instagram</a><a href="#booking">Email</a></div>
+      </div>
+    </div>
+    <div class="footer-bottom section-shell">
+      <p>© 2026 Gulmohar Café</p>
+      <p>Sample concept · Made for Gulmohar</p>
+    </div>
+  </footer>
+
+  <a class="floating-order" href="#delivery" aria-label="Order from home">
+    <span>Delivery</span>
+  </a>
+
+  <div class="bag-overlay" id="bagOverlay" aria-hidden="true"></div>
+  <aside class="bag-drawer" id="bagDrawer" aria-label="Shopping bag" aria-hidden="true">
+    <div class="bag-header">
+      <div>
+        <p class="kicker">Your order</p>
+        <h2>Bag <span id="drawerCount">0</span></h2>
+      </div>
+      <button class="bag-close" id="bagClose" type="button" aria-label="Close bag">×</button>
+    </div>
+    <div class="bag-items" id="bagItems">
+      <div class="bag-empty">
+        <span>G</span>
+        <p>Your bag is ready for something delicious.</p>
+      </div>
+    </div>
+    <div class="bag-footer">
+      <div class="bag-total"><span>Subtotal</span><strong id="bagTotal">₹0</strong></div>
+      <button class="button button-primary bag-checkout" id="bagCheckout" type="button" disabled>
+        Order on WhatsApp <span>↗</span>
+      </button>
+    </div>
+  </aside>
+</body>
+</html>
